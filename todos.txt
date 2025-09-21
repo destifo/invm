@@ -1,0 +1,19 @@
+
+- database connection controller
+- auth using jwt or should I use OAuth / use cookies
+- handlers for
+    - login
+    - sign up
+    - log out
+- request logging
+- create context for user id, 
+
+# 
+- create pg connection and add to AppContext,
+- create the entities for the database
+- handle migrations somehow
+- 
+- for update and create ops, write an `into` from the Dto to the Entity
+- access pg connection from the controller
+- call controller methods from handlers
+- pass handlers as route handlers in the respective feature
